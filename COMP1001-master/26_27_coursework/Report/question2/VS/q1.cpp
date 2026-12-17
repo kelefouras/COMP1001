@@ -24,12 +24,12 @@ void q3();
 #define EPSILON 1e-6 //relative error margin
 
 float A[N][N], u1[N], u2[N], v1[N], v2[N], x[N], y[N], w[N], z[N] ;
-float alpha=0.23, beta=0.45;	
+float alpha=0.23f, beta=0.45f;	
 
 
 int main() {
 
-	double start_1, end_1; //define the timers measuring execution time
+	//double start_1, end_1; //define the timers measuring execution time
 
 	init();//initialize the arrays
 
@@ -74,7 +74,7 @@ int i,j;
 void q1() {
 
    for (int i = 0; i < N; i++) { 
-       w[i] = alpha * u1[i] + 2.0 * beta; 
+       w[i] = alpha * u1[i] + 2.0f * beta; 
 
    } 
 	
